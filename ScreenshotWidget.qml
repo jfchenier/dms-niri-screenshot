@@ -7,6 +7,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import QtQuick.Layouts
 import QtCore
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -145,7 +146,7 @@ PluginComponent {
                 anchors.margins: Theme.spacingM
             }
 
-            DankButton {
+            DButton {
                 id: captureBtn
                 anchors.right: parent.right
                 anchors.verticalCenter: settingsHeader.verticalCenter
@@ -162,7 +163,7 @@ PluginComponent {
                 }
             }
 
-            DankFlickable {
+            DFlickable {
                 anchors.top: settingsHeader.bottom
                 anchors.left: parent.left
                 anchors.right: parent.right
@@ -216,7 +217,7 @@ PluginComponent {
                 width: parent.width
                 spacing: Theme.spacingM
 
-                DankButton {
+                DButton {
                     text: "Capture"
                     width: parent.width
                     height: 36
@@ -260,7 +261,7 @@ PluginComponent {
     horizontalBarPill: Component {
         Row {
             spacing: Theme.spacingS
-            DankIcon {
+            DIcon {
                 name: "camera_enhance"
                 size: Theme.barIconSize(root.barThickness, -4)
                 color: Theme.widgetIconColor
@@ -272,7 +273,7 @@ PluginComponent {
     verticalBarPill: Component {
         Column {
             spacing: Theme.spacingXS
-            DankIcon {
+            DIcon {
                 name: "camera_enhance"
                 size: Theme.barIconSize(root.barThickness, -4)
                 color: Theme.widgetIconColor

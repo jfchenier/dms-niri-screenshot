@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 Column {
     id: root
@@ -73,7 +74,7 @@ Column {
                         anchors.rightMargin: Theme.spacingS
                         spacing: Theme.spacingM
                         
-                        DankIcon {
+                        DIcon {
                             name: modelData.icon
                             color: root.mode === modelData.value ? Theme.primary : Theme.surfaceVariantText
                             size: Theme.iconSize
@@ -89,7 +90,7 @@ Column {
                             verticalAlignment: Text.AlignVCenter 
                         }
                         
-                        DankIcon {
+                        DIcon {
                             visible: root.mode === modelData.value
                             name: "check"
                             color: Theme.primary
@@ -145,7 +146,7 @@ Column {
                     anchors.leftMargin: Theme.spacingS
                     spacing: Theme.spacingM
                     
-                    DankIcon {
+                    DIcon {
                         name: root.showPointer ? "check_box" : "check_box_outline_blank"
                         color: root.showPointer ? Theme.primary : Theme.surfaceVariantText
                         size: Theme.iconSize
@@ -185,7 +186,7 @@ Column {
                     anchors.leftMargin: Theme.spacingS
                     spacing: Theme.spacingM
 
-                    DankIcon {
+                    DIcon {
                         name: (parent.parent.isInteractive || root.saveToDisk) ? "check_box" : "check_box_outline_blank"
                         color: (parent.parent.isInteractive || root.saveToDisk) ? Theme.primary : Theme.surfaceVariantText
                         size: Theme.iconSize
@@ -228,7 +229,7 @@ Column {
                         anchors.leftMargin: Theme.spacingS
                         spacing: Theme.spacingM
 
-                        DankIcon {
+                        DIcon {
                             name: "folder"
                             color: Theme.surfaceVariantText
                             size: Theme.iconSize
@@ -245,7 +246,7 @@ Column {
                     }
                 }
 
-                DankTextField {
+                DTextField {
                     id: customPathInput
                     width: parent.width
                     height: 40
